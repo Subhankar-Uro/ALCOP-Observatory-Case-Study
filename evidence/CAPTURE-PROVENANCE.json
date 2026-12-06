@@ -1,0 +1,187 @@
+[
+  {
+    "source": "01-startup.png",
+    "collection": "final native development verification",
+    "sourceSha256": "393602ea13506fb7a39e87bfcd8cb4e86f6eed7824ba6baaf291872dc4d96496",
+    "exported": "01-workstation.png",
+    "exportSha256": "4620d261bb42762fa680a46acca093ccc24bd2779813f18c0f14aa88c26d25c4",
+    "crop": [
+      0,
+      0,
+      1883,
+      545
+    ],
+    "opaqueRectangles": []
+  },
+  {
+    "source": "academic-image-1.png",
+    "collection": "academic report media",
+    "sourceSha256": "54f183db7f715892868ee3162c6a42beadcc5e49a2bdf16b5978c701ddca520e",
+    "exported": "02-comparison.png",
+    "exportSha256": "6a199049f935fa3550f62737ee8956211605cec5077e3ebb0207a406053e63f1",
+    "crop": [
+      0,
+      0,
+      1883,
+      1020
+    ],
+    "opaqueRectangles": [
+      [
+        1550,
+        201,
+        333,
+        37
+      ],
+      [
+        1625,
+        322,
+        252,
+        41
+      ]
+    ]
+  },
+  {
+    "source": "04-microscope-tir.png",
+    "collection": "final native development verification",
+    "sourceSha256": "78ea8582e4346be63e9728743eeb9e533b1ccf8234b3af7c904d9bb3e1235300",
+    "exported": "03-microscope.png",
+    "exportSha256": "ed741094c6fdb6159654d94066d7a84876a578b17d9da3f05cfbb1650beb1fcc",
+    "crop": [
+      0,
+      0,
+      1883,
+      672
+    ],
+    "opaqueRectangles": [
+      [
+        1550,
+        201,
+        333,
+        37
+      ],
+      [
+        1625,
+        322,
+        252,
+        41
+      ],
+      [
+        296,
+        625,
+        1525,
+        45
+      ]
+    ]
+  },
+  {
+    "source": "07-pipeline.png",
+    "collection": "final native development verification",
+    "sourceSha256": "5b558e8fc3db5f717b1b76e7a4aacc3bc2492bfb41e0cfda04adc13eb2e87cae",
+    "exported": "04-pipeline-and-dependencies.png",
+    "exportSha256": "d1e84a7bf10a740c0f784ecbffd50e5c534ebe479fb8be7faebc2f429745cded",
+    "crop": [
+      0,
+      0,
+      1883,
+      685
+    ],
+    "opaqueRectangles": [
+      [
+        1550,
+        201,
+        333,
+        37
+      ],
+      [
+        1625,
+        322,
+        252,
+        41
+      ]
+    ]
+  },
+  {
+    "source": "08-lab.png",
+    "collection": "final native development verification",
+    "sourceSha256": "0a2fca59e8c863e1b2e34412d94dbd039a2654759cd8ac8565e4e9f02f4ee938",
+    "exported": "05-experiment-lab.png",
+    "exportSha256": "4639f9a43b1c9b7bac0a6a9d500d9dcaec39650861ee0124128c31d00d75b3cf",
+    "crop": [
+      0,
+      0,
+      1883,
+      929
+    ],
+    "opaqueRectangles": [
+      [
+        1550,
+        201,
+        333,
+        37
+      ],
+      [
+        1625,
+        322,
+        252,
+        41
+      ],
+      [
+        305,
+        445,
+        1516,
+        121
+      ],
+      [
+        529,
+        731,
+        1305,
+        145
+      ]
+    ]
+  },
+  {
+    "source": "09-archive.png",
+    "collection": "final native development verification",
+    "sourceSha256": "d71ed79577aaf45f6c7acc96b20b69f9c9ce1cd989a715a471f2e9394ee05f15",
+    "exported": "06-evidence-archive.png",
+    "exportSha256": "f8cb253066058eb5ac528d1dc403c612f83477873f9771cd54a82597a7540725",
+    "crop": [
+      0,
+      0,
+      1883,
+      669
+    ],
+    "opaqueRectangles": [
+      [
+        1560,
+        200,
+        323,
+        68
+      ],
+      [
+        316,
+        401,
+        663,
+        29
+      ],
+      [
+        333,
+        466,
+        623,
+        35
+      ],
+      [
+        332,
+        525,
+        338,
+        28
+      ],
+      [
+        1465,
+        621,
+        396,
+        38
+      ]
+    ]
+  }
+]
